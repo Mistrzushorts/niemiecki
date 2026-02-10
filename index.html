@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nauka słówek niemieckich - Pory roku, ubrania, dyscypliny sportowe. Interaktywny quiz do nauki języka niemieckiego.">
+    <meta name="keywords" content="niemiecki, słówka, quiz, nauka, rodzajniki, pory roku, ubrania, sport">
+    <meta name="author" content="Mistrzu Shorts">
+    <meta property="og:title" content="Niemiecki - Quiz Słówek">
+    <meta property="og:description" content="Nowoczesny quiz do nauki słówek niemieckich">
+    <meta property="og:type" content="website">
+    <title>Niemiecki - Quiz Słówek | Nauka Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Deutsch Master</h1>
+            <p class="subtitle">Nauka słówek niemiecki</p>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="nav-menu">
+        <div class="container">
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-grid" id="nav-grid">
+                <a href="#seasons" class="nav-tile" data-section="seasons">
+                    <span class="nav-icon">🍃</span>
+                    <span class="nav-text">Pory Roku</span>
+                </a>
+                <a href="#clothes" class="nav-tile" data-section="clothes">
+                    <span class="nav-icon">👕</span>
+                    <span class="nav-text">Ubrania</span>
+                </a>
+                <a href="#summer" class="nav-tile" data-section="summer">
+                    <span class="nav-icon">☀️</span>
+                    <span class="nav-text">Letnie Sporty</span>
+                </a>
+                <a href="#winter" class="nav-tile" data-section="winter">
+                    <span class="nav-icon">❄️</span>
+                    <span class="nav-text">Zimowe Sporty</span>
+                </a>
+                <a href="#quiz" class="nav-tile nav-quiz" data-section="quiz">
+                    <span class="nav-icon">🧠</span>
+                    <span class="nav-text">Quiz</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Pory Roku Section -->
+            <section id="seasons" class="content-section">
+                <h2 class="section-title">🍃 Pory Roku (Jahreszeiten)</h2>
+                <div class="words-grid">
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Frühling</div>
+                        <div class="word-meaning">wiosna</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Sommer</div>
+                        <div class="word-meaning">lato</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Herbst</div>
+                        <div class="word-meaning">jesień</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Winter</div>
+                        <div class="word-meaning">zima</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ubrania Section -->
+            <section id="clothes" class="content-section">
+                <h2 class="section-title">👕 Ubrania (Kleidung)</h2>
+                <div class="words-grid">
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Mantel</div>
+                        <div class="word-meaning">płaszcz</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Wintermantel</div>
+                        <div class="word-meaning">płaszcz zimowy</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Pullover</div>
+                        <div class="word-meaning">sweter</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Ballerina</div>
+                        <div class="word-meaning">balerina (but)</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Handschuh</div>
+                        <div class="word-meaning">rękawiczka</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Rock</div>
+                        <div class="word-meaning">spódnica</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Schal</div>
+                        <div class="word-meaning">szalik</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article der">der</div>
+                        <div class="word-word">Schuh</div>
+                        <div class="word-meaning">but</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Bluse</div>
+                        <div class="word-meaning">bluzka</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Jacke</div>
+                        <div class="word-meaning">kurtka</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Hose</div>
+                        <div class="word-meaning">spodnie</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Schuhe</div>
+                        <div class="word-meaning">buty</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Winterjacke</div>
+                        <div class="word-meaning">kurtka zimowa</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Jeans</div>
+                        <div class="word-meaning">dżinsy</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article die">die</div>
+                        <div class="word-word">Mütze</div>
+                        <div class="word-meaning">czapka</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Kleid</div>
+                        <div class="word-meaning">sukienka</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Sommerkleid</div>
+                        <div class="word-meaning">sukienka letnia</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">T-Shirt</div>
+                        <div class="word-meaning">T-Shirt</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Hemd</div>
+                        <div class="word-meaning">koszula</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Sweatshirt</div>
+                        <div class="word-meaning">bluza (sportowa)</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Letnie Dyscypliny Sportowe Section -->
+            <section id="summer" class="content-section">
+                <h2 class="section-title">☀️ Letnie Dyscypliny Sportowe (Sommersportarten)</h2>
+                <div class="words-grid">
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Badminton</div>
+                        <div class="word-meaning">badminton</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Radfahren</div>
+                        <div class="word-meaning">jazda na rowerze</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Rudern</div>
+                        <div class="word-meaning">wioślarstwo</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Segeln</div>
+                        <div class="word-meaning">żeglarstwo</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Zimowe Dyscypliny Sportowe Section -->
+            <section id="winter" class="content-section">
+                <h2 class="section-title">❄️ Zimowe Dyscypliny Sportowe (Wintersportarten)</h2>
+                <div class="words-grid">
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Eishockey</div>
+                        <div class="word-meaning">hokej na lodzie</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Rodeln</div>
+                        <div class="word-meaning">saneczkarstwo</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Schlittschuhlaufen</div>
+                        <div class="word-meaning">jazda na łyżwach</div>
+                    </div>
+                    <div class="word-card">
+                        <div class="word-article das">das</div>
+                        <div class="word-word">Skilaufen</div>
+                        <div class="word-meaning">jazda na nartach</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quiz Section 1 -->
+            <section id="quiz" class="content-section quiz-section">
+                <h2 class="section-title">🧠 Quiz 1 - Polska → Niemiecki</h2>
+                <p class="quiz-description">Tłumacz słowa z polskiego na niemiecki i wybierz prawidłowy rodzajnik!</p>
+                
+                <div id="quiz-container" class="quiz-container">
+                    <!-- Quiz Content Generated by JavaScript -->
+                </div>
+                
+                <div id="quiz-result" class="quiz-result hidden">
+                    <div class="result-content">
+                        <h3>🎉 Twój Wynik!</h3>
+                        <div class="result-score">
+                            <span id="score-value">0</span><span id="score-total">/15</span>
+                        </div>
+                        <p id="result-message"></p>
+                        <button onclick="nextQuiz()" class="btn-restart">Przejdź do Quiz 2</button>
+                    </div>
+                </div>
+            </section>
+
+            
+         
+
+            <!-- Mole Game Section -->
+            <section id="mole" class="content-section quiz-section">
+                <h2 class="section-title">🔨 O Rety Krety!</h2>
+                <p class="quiz-description">Klikaj na krety z prawidłowymi tłumaczeniami! Każde kliknięcie +5 pkt, pełny poziom +10 pkt. 10 poziomów rosnącej trudności!</p>
+                
+                <div id="mole-game-container" class="mole-game-wrapper">
+                    <!-- Mole Game Content Generated by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 | Mistrzu Shorts | Wszelkie Prawa Zastrzeżone</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
